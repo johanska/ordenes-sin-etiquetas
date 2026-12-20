@@ -58,7 +58,17 @@ La entrada de las funciones representa la relación **transitiva completa**, no 
 
 ## Límites
 
-Este ejercicio no recupera coordenadas, escalas, distancias, geometría lorentziana ni una distribución etiquetada sin intercambiabilidad. No constituye una prueba de reconstrucción causal general. Preparé el ejemplo con asistencia de IA y lo comprobé mediante pruebas locales; no dispone de revisión por pares ni de validación externa.
+Este ejercicio no recupera coordenadas, escalas, distancias, geometría lorentziana ni una distribución etiquetada sin intercambiabilidad. No constituye una prueba de reconstrucción causal general. Comprobé el ejemplo mediante pruebas locales; no dispone de revisión por pares ni de validación externa.
+
+## Trabajo previo
+
+- L. Bombelli (2000), [Statistical Lorentzian geometry and the closeness of Lorentzian manifolds](https://arxiv.org/abs/gr-qc/0002053).
+- S. Janson (2011), [Poset limits and exchangeable random posets](https://doi.org/10.1007/s00493-011-2591-x).
+- M. Braun (2026), [Spacetime reconstruction by order and number](https://doi.org/10.1088/1361-6382/ae456c).
+
+Distingo este lema finito elemental de los teoremas de reconstrucción geométrica, que exigen sus propias hipótesis. No atribuyo a esta demostración una novedad que no he establecido.
+
+[Criterios de investigación y uso de herramientas](https://johanska.github.io/metodo.html).
 
 ## Contacto
 
